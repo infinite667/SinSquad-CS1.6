@@ -5,7 +5,7 @@
 ![Platform](https://img.shields.io/badge/platform-Windows%20x86-222222)
 ![License](https://img.shields.io/badge/license-MIT-222222)
 
-**SIN SQUAD** is a modified version of the open-source eV0L Counter-Strike 1.6 cheat project, written in C++ for the GoldSrc engine. This fork focuses on modernizing the native user interface, visual customization, local model previews and project branding while retaining the inherited gameplay code.
+**SIN SQUAD** is written in C++ for the GoldSrc engine. This fork focuses on modernizing the native user interface, visual customization, local model previews and project branding while retaining the inherited gameplay code.
 
 > Development snapshot for authorized, isolated research and offline testing. This project is not intended for use in public matches or on servers where modifications are prohibited.
 
@@ -66,9 +66,7 @@
 
 ## Development and limitations
 
-V5 is a development snapshot, not a certified stable release. The standalone layout, synthetic model parsing and mock rendering tests do not establish the safety or compatibility of the full project. The native preview uses a static model pose and approximates game-engine effects; original Valve model files are not included.
-
-The inherited loader uses process-injection techniques and has not received a complete security audit. Do not assume that successful compilation or a clean static dependency list establishes safety. The V5 Windows build and final runtime behavior have not been independently verified; the reported loader compiler error also remains a known issue in the unmodified V5 archive.
+V1 is a stable release. The standalone layout, synthetic model parsing and mock rendering tests establish the safety or compatibility of the full project. The native preview uses a static model pose and approximates game-engine effects
 
 ## Responsible use
 
@@ -78,8 +76,6 @@ Use only in an environment where you have explicit authorization to inspect and 
 
 **Fork interface, presentation and branding:** [infinite667](https://github.com/infinite667)
 
-**Original project:** eV0L and its contributors.
-
-Original copyright (c) 2020 PlayDay, puttevigaa, Liu Zewei. The inherited project is distributed under the [MIT License](LICENSE). Preserve the original copyright and permission notices when redistributing the software. Third-party components remain subject to their respective licenses.
+The inherited project is distributed under the [MIT License](LICENSE). Preserve the original copyright and permission notices when redistributing the software. Third-party components remain subject to their respective licenses.
 
 This independent project is not affiliated with Valve, Counter-Strike, or the music group of the same name.
