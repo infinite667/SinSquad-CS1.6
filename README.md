@@ -32,7 +32,7 @@
 | Route | Inherited route recording and management. |
 | Misc | Interface customization, shared visual colors and utilities. |
 
-## V5 changes
+## V1 changes
 
 - Fixed menu size across all main categories, with viewport-aware scaling.
 - Matching filled double-S branding in the native menu and launcher.
