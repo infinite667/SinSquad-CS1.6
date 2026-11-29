@@ -1,0 +1,10 @@
+#include "model_preview.h"
+#include <cassert>
+#include <iostream>
+using namespace ss_preview;
+static void put(std::vector<unsigned char>& b,int off,int val){for(int i=0;i<4;i++)b[off+i]=(unsigned char)((unsigned)val>>(i*8));}
+static void putf(std::vector<unsigned char>& b,int off,float f){int i;std::memcpy(&i,&f,4);put(b,off,i);}
+static void half(std::vector<unsigned char>& b,int off,int val){b[off]=(unsigned char)val;b[off+1]=(unsigned char)((unsigned)val>>8);}
+int main(){std::vector<unsigned char> b(2000);put(b,0,0x54534449);put(b,4,10);put(b,140,1);put(b,144,244);put(b,276,-1);put(b,180,1);put(b,184,1000);put(b,1068,1);put(b,1072,1);put(b,1076,1200);b[1200]=0;b[1201]=200;b[1202]=100;b[1203]=50;put(b,192,1);put(b,200,1100);put(b,156,1);put(b,160,900);putf(b,908,-1);putf(b,912,-1);putf(b,916,0);putf(b,920,1);putf(b,924,1);putf(b,928,20);put(b,204,1);put(b,208,356);put(b,420,1);put(b,428,432);put(b,504,1);put(b,508,544);put(b,512,3);put(b,516,564);put(b,520,568);put(b,548,604);putf(b,572,-10);putf(b,584,10);putf(b,600,20);half(b,604,3);half(b,606,0);half(b,614,1);half(b,622,2);half(b,630,0); // triangle in YZ plane, one texture
+ Model m=parse(b);assert(m.tris.size()==1&&m.bones.size()==1&&m.textures.size()==1&&m.hitboxes.size()==1);View v;v.angle=0;auto frame=render(m,v);assert(frame.rgba.size()==192*256*4&&frame.hitboxCorners.size()==8);int pixel=-1;for(int k=0;k<192*256;++k)if(frame.rgba[k*4+3]==255){pixel=k;break;}assert(pixel>=0&&frame.rgba[pixel*4]==200);v.mode=3;v.color[0]=0;v.color[1]=1;v.color[2]=0;v.glowRadius=3;auto styled=render(m,v);assert(styled.rgba[pixel*4]==0&&styled.rgba[pixel*4+1]==255);bool glow=false;for(size_t k=3;k<styled.rgba.size();k+=4)if(styled.rgba[k]&&styled.rgba[k]<255)glow=true;assert(glow);auto split=b;put(split,180,0);auto companionModel=parse(split,b);assert(companionModel.textures.size()==1);auto bad=b;put(bad,208,0x7fffffff);try{parse(bad);assert(false);}catch(const std::runtime_error&){}bad=b;half(bad,614,900);try{parse(bad);assert(false);}catch(const std::runtime_error&){}std::cout<<"Synthetic GoldSrc parser, texture, raster, tint, glow and malformed-data tests passed\n";
+}

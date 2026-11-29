@@ -1,0 +1,13 @@
+.vs/
+build_tests/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.log
+*.user
+*.suo
+*.exe
+*.dll
