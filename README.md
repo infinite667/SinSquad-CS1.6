@@ -1,5 +1,7 @@
 # SIN SQUAD | Counter-Strike 1.6
 
+> A C++ Counter-Strike 1.6 project focused on interface modernization and isolated offline testing.
+
 ![Version](https://img.shields.io/badge/version-V5-8b5cf6)
 ![Language](https://img.shields.io/badge/language-C%2B%2B-8b5cf6)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x86-222222)
