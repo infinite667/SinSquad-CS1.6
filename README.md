@@ -1,4 +1,4 @@
-# SIN SQUAD | Counter-Strike 1.6
+<h1 align="center">SIN SQUAD | Counter-Strike 1.6</h1>
 
 <div align="center">
 
