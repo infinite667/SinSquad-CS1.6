@@ -22,12 +22,13 @@
 - [Development and limitations](#development-and-limitations)
 - [Responsible use](#responsible-use)
 - [Credits and license](#credits-and-license)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
 > A C++ Counter-Strike 1.6 project focused on interface modernization and isolated offline testing.
-
 
 **SIN SQUAD** is written in C++ for the GoldSrc engine. This fork focuses on modernizing the native user interface, visual customization, local model previews and project branding while retaining the inherited gameplay code.
 
@@ -104,6 +105,8 @@ The inherited project is distributed under the [MIT License](LICENSE). Preserve 
 
 This independent project is not affiliated with Valve, Counter-Strike, or the music group of the same name.
 
-## Maintainer
+## Researcher
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
