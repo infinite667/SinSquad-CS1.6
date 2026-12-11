@@ -1,11 +1,33 @@
 # SIN SQUAD | Counter-Strike 1.6
 
+<div align="center">
+
+![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=flat-square) ![Target: Windows x86](https://img.shields.io/badge/Target-Windows%20x86-0078D6?style=flat-square) ![Project: Game Development](https://img.shields.io/badge/Project-Game%20Development-5B6CFF?style=flat-square)
+
+*A C++ Counter-Strike 1.6 project focused on interface modernization and isolated offline testing.*
+
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Menu organization](#menu-organization)
+- [V1 changes](#v1-changes)
+- [Technical information](#technical-information)
+- [Project structure](#project-structure)
+- [Development and limitations](#development-and-limitations)
+- [Responsible use](#responsible-use)
+- [Credits and license](#credits-and-license)
+- [Maintainer](#maintainer)
+
+---
+
 > A C++ Counter-Strike 1.6 project focused on interface modernization and isolated offline testing.
 
-![Version](https://img.shields.io/badge/version-V5-8b5cf6)
-![Language](https://img.shields.io/badge/language-C%2B%2B-8b5cf6)
-![Platform](https://img.shields.io/badge/platform-Windows%20x86-222222)
-![License](https://img.shields.io/badge/license-MIT-222222)
 
 **SIN SQUAD** is written in C++ for the GoldSrc engine. This fork focuses on modernizing the native user interface, visual customization, local model previews and project branding while retaining the inherited gameplay code.
 
@@ -81,3 +103,7 @@ Use only in an environment where you have explicit authorization to inspect and 
 The inherited project is distributed under the [MIT License](LICENSE). Preserve the original copyright and permission notices when redistributing the software. Third-party components remain subject to their respective licenses.
 
 This independent project is not affiliated with Valve, Counter-Strike, or the music group of the same name.
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
